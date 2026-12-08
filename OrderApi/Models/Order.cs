@@ -15,5 +15,9 @@ public class Order
     public decimal TotalAmount =>
         Quantity * UnitPrice;
 
+    public string Status { get; set; } = "New";
+
     public DateTime CreatedDate { get; set; }
+
+    public DateTime? ModifiedDate { get; set; }
 }
